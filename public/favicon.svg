@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="الحكواتي العربي">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b294c" />
+      <stop offset="1" stop-color="#040812" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="50%">
+      <stop offset="0" stop-color="#f4c46a" stop-opacity=".38" />
+      <stop offset="1" stop-color="#f4c46a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6dc" />
+      <stop offset="1" stop-color="#e2ba6c" />
+    </linearGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe6a2" />
+      <stop offset="1" stop-color="#f4c46a" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="196" fill="url(#glow)" />
+  <rect x="22" y="22" width="468" height="468" rx="98" fill="none" stroke="#f4c46a" stroke-opacity=".18" stroke-width="2" />
+
+  <path d="M250 205C220 186 170 180 122 188V352C170 344 220 352 250 378Z" fill="url(#page)" stroke="#8a5a1a" stroke-width="4" stroke-linejoin="round" />
+  <path d="M262 205C292 186 342 180 390 188V352C342 344 292 352 262 378Z" fill="url(#page)" stroke="#8a5a1a" stroke-width="4" stroke-linejoin="round" />
+  <path d="M256 208V382" stroke="#c99233" stroke-width="5" stroke-linecap="round" />
+
+  <g stroke="#7a4c12" stroke-opacity=".3" stroke-width="4" stroke-linecap="round">
+    <path d="M148 238 226 246M286 246 364 238" />
+    <path d="M148 272 226 280M286 280 364 272" />
+    <path d="M148 306 226 314M286 314 364 306" />
+  </g>
+
+  <path d="M256 72 266 102 296 112 266 122 256 152 246 122 216 112 246 102Z" fill="url(#star)" />
+  <path d="M344 135 348 148 361 152 348 156 344 169 340 156 327 152 340 148Z" fill="#fff0c4" fill-opacity=".93" />
+</svg>

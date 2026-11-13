@@ -1,36 +1,109 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Multi-Voice Storyteller (Arabic)</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="الحكواتي العربي: حوّل قصصك العربية إلى سرد صوتي متعدد الشخصيات. تطبيق ويب مستقل يعمل داخل جهازك دون إنترنت ودون مفاتيح API."
+    />
+    <meta name="theme-color" content="#070b16" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="الحكواتي" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>الحكواتي العربي · حكايات بأصوات متعددة</title>
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Inter:wght@400;500;700&display=swap');
-
+      html,
       body {
-        font-family: 'Inter', sans-serif;
+        margin: 0;
+        min-height: 100%;
+        background: #070b16;
+        color: #eef2ff;
       }
-      .font-cairo {
-        font-family: 'Cairo', sans-serif;
+      #boot {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: Tahoma, Arial, sans-serif;
+      }
+      .boot-card {
+        text-align: center;
+        padding: 2rem;
+      }
+      .boot-mark {
+        width: 74px;
+        height: 74px;
+        margin: 0 auto 1.25rem;
+        border-radius: 24px;
+        background: linear-gradient(135deg, #f4c46a, #b7791f);
+        display: grid;
+        place-items: center;
+        color: #12101a;
+        font-size: 2rem;
+        font-weight: 700;
+        box-shadow: 0 20px 60px rgba(244, 196, 106, 0.25);
+      }
+      .boot-title {
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+      }
+      .boot-sub {
+        margin-top: 0.5rem;
+        font-size: 0.9rem;
+        color: #9aa7c2;
+      }
+      .boot-dots {
+        margin-top: 1.25rem;
+        display: flex;
+        gap: 0.4rem;
+        justify-content: center;
+      }
+      .boot-dots i {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: #f4c46a;
+        opacity: 0.35;
+        animation: bootPulse 1.2s ease-in-out infinite;
+      }
+      .boot-dots i:nth-child(2) {
+        animation-delay: 0.15s;
+      }
+      .boot-dots i:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+      @keyframes bootPulse {
+        0%,
+        100% {
+          opacity: 0.25;
+          transform: translateY(0);
+        }
+        50% {
+          opacity: 1;
+          transform: translateY(-3px);
+        }
       }
     </style>
-  <script type="importmap">
-{
-  "imports": {
-    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
-    "react/": "https://aistudiocdn.com/react@^19.2.0/",
-    "react": "https://aistudiocdn.com/react@^19.2.0",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
-</head>
-  <body class="bg-gray-900 text-white">
-    <div id="root"></div>
-    <script type="module" src="./index.tsx"></script>
-  <script type="module" src="/index.tsx"></script>
-</body>
+  </head>
+  <body>
+    <div id="root">
+      <div id="boot">
+        <div class="boot-card">
+          <div class="boot-mark">ح</div>
+          <div class="boot-title">الحكواتي العربي</div>
+          <div class="boot-sub">نُجهّز لك حكايتك…</div>
+          <div class="boot-dots"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
