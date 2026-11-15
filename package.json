@@ -1,9 +1,9 @@
 {
-  "name": "multi-voice-storyteller-arabic",
+  "name": "voiceover-studio-arabic",
   "private": true,
-  "version": "2.0.0",
+  "version": "3.0.0",
   "type": "module",
-  "description": "الحكواتي العربي — تطبيق ويب مستقل لتحويل القصص العربية إلى سرد صوتي متعدد الشخصيات، يعمل داخل المتصفح دون مفاتيح API.",
+  "description": "استوديو الحكواتي — استوديو تعليق صوتي عربي بأصوات عصبية طبيعية بكل اللغات و١٦ لهجة، مع توزيع تلقائي على المتحدثين وتصدير WAV وSRT.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

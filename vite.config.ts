@@ -12,10 +12,10 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
-        name: 'الحكواتي العربي — حكايات بأصوات متعددة',
-        short_name: 'الحكواتي',
+        name: 'استوديو الحكواتي — تعليق صوتي طبيعي',
+        short_name: 'استوديو الحكواتي',
         description:
-          'حوّل قصصك العربية إلى سرد صوتي متعدد الشخصيات. يعمل داخل جهازك دون إنترنت ودون مفاتيح API.',
+          'استوديو تعليق صوتي عربي: أصوات عصبية طبيعية بكل اللغات و١٦ لهجة عربية، توزيع تلقائي على المتحدثين، وتصدير WAV مع SRT وVTT.',
         lang: 'ar',
         dir: 'rtl',
         start_url: './',
@@ -24,7 +24,7 @@ export default defineConfig({
         orientation: 'any',
         background_color: '#070b16',
         theme_color: '#070b16',
-        categories: ['education', 'entertainment', 'books'],
+        categories: ['productivity', 'entertainment', 'education'],
         icons: [
           {
             src: 'icons/icon-192.png',

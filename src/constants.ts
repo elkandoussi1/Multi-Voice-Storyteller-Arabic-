@@ -8,8 +8,8 @@ import type {
   VoiceRole,
 } from './types';
 
-export const APP_NAME = 'الحكواتي العربي';
-export const APP_TAGLINE = 'حكاياتٌ تنبض بأصواتٍ متعددة';
+export const APP_NAME = 'استوديو الحكواتي';
+export const APP_TAGLINE = 'تعليق صوتي طبيعي بكل اللغات واللهجات';
 export const STORAGE_KEY_STORY = 'hakawati:story:v2';
 export const STORAGE_KEY_SETTINGS = 'hakawati:settings:v2';
 export const STORAGE_KEY_CAST = 'hakawati:cast:v2';
@@ -17,7 +17,7 @@ export const STORAGE_KEY_INSTALL_DISMISSED = 'hakawati:install-dismissed:v1';
 export const NARRATOR_KEY = '__narrator__';
 export const NARRATOR_NAME = 'الراوي';
 
-export const MAX_STORY_LENGTH = 12000;
+export const MAX_STORY_LENGTH = 30000;
 export const MAX_EXPORT_LENGTH = 8000;
 
 export const ROLES: Record<VoiceRole, RoleDefinition> = {

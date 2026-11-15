@@ -1,41 +1,57 @@
 <div dir="rtl">
 
-# 🎙️ الحكواتي العربي
+# 🎙️ استوديو الحكواتي
 
-**حوّل قصصك العربية إلى سرد صوتي متعدد الشخصيات، داخل متصفحك، دون أي مفتاح API.**
+**استوديو تعليق صوتي عربي: الصق النص، وزّع الأصوات على المتحدثين، واضغط «ولّد» — تحصل على تسجيل طبيعي واحد جاهز للتنزيل.**
 
-[**جرّب التطبيق مباشرة ←**](https://elkandoussi1.github.io/Multi-Voice-Storyteller-Arabic-/)
+[**جرّب الاستوديو مباشرة ←**](https://elkandoussi1.github.io/Multi-Voice-Storyteller-Arabic-/)
 
-> نسخة مستقلة تمامًا عن Gemini: لا خادم، لا تسجيل، ولا مفاتيح. النطق يتم بأصوات جهازك، والقصة تبقى محفوظة محليًا.
+> ليس نطقًا آليًا من نظامك. الاستوديو يستخدم أصواتًا عصبية (Neural) حقيقية: أكثر من ٣٠٠ صوت، ٧٠+ لغة، و١٦ لهجة عربية — من الفصحى إلى الخليجية والمغربية والعراقية.
 
 </div>
 
 <div align="center">
 
-`React 19` · `TypeScript` · `Vite 7` · `Web Speech API` · `PWA` · `RTL`
+`React 19` · `TypeScript` · `Vite 7` · `Edge Neural` · `Azure Speech` · `ElevenLabs` · `Piper` · `PWA` · `RTL`
 
 </div>
 
 <div dir="rtl">
 
-## ✨ ما الذي يفعله التطبيق؟
+## ✨ لماذا هذا الاستوديو؟
 
-- **يقرأ القصة بأصوات متعددة:** يتعرّف على أسماء الشخصيات والحوار، ويخصّص لكل شخصية صوتًا ونبرة وسرعة مختلفة.
-- **يعمل فورًا:** يبدأ السرد بمجرد الضغط على «شغّل الحكاية»، دون انتظار توليد أو رفع ملفات.
-- **عربي أولًا:** واجهة من اليمين إلى اليسار، خطوط عربية، ولهجات وأدوار تناسب الحكايات العربية.
-- **تثبيت كتطبيق:** يعمل كتطبيق PWA على الهاتف والحاسوب، ويُفتح دون إنترنت بعد الزيارة الأولى.
-- **حفظ محلي:** النص والإعدادات وطاقم الأصوات تُحفظ في المتصفح، بلا حساب ولا خادم.
-- **تصدير WAV اختياري:** ملف صوتي قابل للتنزيل والمشاركة عبر محرك محلي يعمل داخل المتصفح.
+| الميزة | التفصيل |
+| :--- | :--- |
+| **أصوات طبيعية** | أصوات عصبية مدرَّبة على كلام بشري، لا Web Speech API ولا أصوات النظام الآلية. |
+| **كل اللغات واللهجات** | ١٦ لهجة عربية + الإنجليزية والفرنسية والتركية والفارسية والأردية والصينية… وأكثر من ٧٠ لغة. |
+| **توزيع تلقائي على المتحدثين** | يقرأ `الاسم: النص` والحوار بين `«…»`، ويعطي كل شخصية صوتًا مستقلًا. |
+| **مونتاج تلقائي** | يضبط الوقفات بين المتحدثين وداخل النص، ثم يخرج ملفًا واحدًا متواصلًا. |
+| **تصدير احترافي** | WAV عالي الجودة + SRT + VTT + نسخة نصية، كلها من التوقيتات نفسها. |
+| **أداء متحكَّم فيه** | ثمانية أساليب أداء (حكواتي، درامي، تشويق، همس…)، سرعة ونبرة لكل متحدث. |
+| **خصوصية** | المفاتيح والنص يبقيان في متصفحك؛ لا حساب ولا تتبّع ولا خادم لنا. |
+| **يعمل كتطبيق** | PWA يُثبَّت على أندرويد وآيفون وويندوز وماك، بواجهة عربية RTL. |
 
-## 🚀 كيف تستخدمه؟
+## 🚀 البدء في دقيقتين
 
-1. افتح [رابط التطبيق](https://elkandoussi1.github.io/Multi-Voice-Storyteller-Arabic-/).
-2. اكتب قصتك، أو اختر أحد الأمثلة الجاهزة: «الحطّاب والنجمة»، «سرّ المكتبة»، «رحلة إلى القمر».
-3. اضغط **شغّل الحكاية**. ستُقرأ القصة بالأصوات المتاحة على جهازك، ويمكنك تتبّع المقطع الحالي والانتقال بين المقاطع.
+### ١. افتح الاستوديو
 
-### كيف تجعل كل شخصية تتحدث بصوت مختلف؟
+[**الرابط المباشر**](https://elkandoussi1.github.io/Multi-Voice-Storyteller-Arabic-/) — لا يحتاج تثبيتًا.
 
-اكتب اسم الشخصية ثم نقطتين، أو ضع الحوار بين علامتي تنصيص `«…»`:
+### ٢. اربط الأصوات المجانية (مرة واحدة)
+
+أصوات Edge العصبية ترفض الاتصال المباشر من المتصفحات غير Edge، لذلك ننشر «Relay» صغيرًا على Cloudflare مجانًا:
+
+1. أنشئ حسابًا على [Cloudflare](https://dash.cloudflare.com/sign-up) (بلا بطاقة بنكية).
+2. **Workers & Pages ← Create ← Worker**، وسمّه `voiceover-relay`.
+3. **Deploy ← Edit code**، ثم الصق كامل محتوى [`relay/worker.js`](./relay/worker.js) واضغط **Deploy**.
+4. انسخ الرابط `https://voiceover-relay.<حسابك>.workers.dev`.
+5. في الاستوديو: **الإعدادات ← أصوات Neural المجانية ← الصق الرابط ← تحقّق واربط**.
+
+الدليل الكامل مع الأوامر في [`relay/README.md`](./relay/README.md). بعد الربط تظهر كل الأصوات مباشرة، ويمكنك سماع نموذج قصير من كل صوت قبل اختياره.
+
+> تفضّل عدم نشر Relay؟ استخدم **Azure Speech** بمفتاحك (نفس الأصوات عبر الواجهة الرسمية، بحصة مجانية شهرية)، أو **ElevenLabs** لأعلى واقعية، أو **المحرك المحلي** دون إنترنت وبجودة أقل.
+
+### ٣. اكتب وولّد
 
 ```text
 الراوي: في قديم الزمان، كان هناك حطّابٌ طيّب يعيش عند أطراف الغابة.
@@ -45,149 +61,151 @@
 النجمة: لكنني لا أستطيع العودة إلى السماء وحدي.
 ```
 
-يتعرّف التطبيق تلقائيًا على:
+اضغط **«ولّد التعليق الصوتي»** (أو `Ctrl + Enter`). سترى التقدّم مقطعًا بمقطع، ثم مشغّلًا واحدًا وملفات التنزيل.
 
-- **الراوي** وأسماء الشخصيات المكتوبة قبل النقطتين.
-- **الحوار** الوارد بين `«...»` أو `"..."`، وينسبه إلى الشخصية التي سبقته.
-- **الجنس التقريبي** من الاسم (مثل «سارة» أو «الأم») لاختيار صوت أقرب.
-- **الأدوار الخاصة** مثل الطفل، أو الجدّة، أو الحكواتي، عبر إعدادات الصوت.
+## 📚 مصادر الأصوات الأربعة
+
+| المصدر | الجودة | الإعداد | ملاحظات |
+| :--- | :--- | :--- | :--- |
+| **Edge Neural** ⭐ | عالية جدًا | Relay مجاني مرة واحدة | ٣٠٠+ صوت، ١٦ لهجة عربية، بلا مفتاح ولا اشتراك. |
+| **Azure Speech** | عالية جدًا | مفتاح + منطقة | نفس أصوات Edge رسميًا، وحصة F0 نحو ٥٠٠ ألف حرف شهريًا. |
+| **ElevenLabs** | الأعلى واقعية | مفتاح شخصي | أفضل أداء عاطفي واستنساخ صوتي، بحصة محدودة. |
+| **محرك محلي (Piper)** | متوسطة | لا شيء | يعمل دون إنترنت بعد أول تنزيل (~٦٣ ميجابايت)، صوت عربي واحد. |
+
+الاستوديو يجلب قائمة الأصوات الحيّة من كل مصدر مرتبط، ويعرض قائمة Edge المنسّقة قبل الربط حتى تستطيع التصفّح والاستماع للتجربة.
+
+## 🎛️ كيف يعمل؟
+
+```text
+نصك
+ │
+ ├─ محلّل النص       → مقاطع + متحدثون + تقدير الجنس والدور
+ │
+ ├─ طاقم الأصوات     → صوت لكل متحدث (تلقائي أو يدوي) + أسلوب أداء
+ │
+ ├─ طبقة المزوّدات    → Edge / Azure / ElevenLabs / Piper
+ │     ├─ تقسيم النص إلى مقاطع قصيرة
+ │     ├─ SSML: prosody + mstts:express-as عند دعم الصوت
+ │     └─ إعادة محاولة تلقائية عند فشل الشبكة
+ │
+ └─ المونتاج          → OfflineAudioContext: دمج، فواصل، تطبيع، WAV 24kHz
+       └─ SRT / VTT / TXT من التوقيتات نفسها
+```
+
+- **أسلوب الأداء** يُطبَّق كمعاملات سرعة ونبرة، ويُضاف كـ `mstts:express-as` فقط إذا كان الصوت يعلن دعم ذلك الأسلوب — كي لا يُرفض الطلب.
+- **الأصوات تُعرَّف بالمزوّد** (`edge:ar-EG-SalmaNeural` مقابل `azure:ar-EG-SalmaNeural`)، لأن المعرّفات القصيرة تتشابه بين المصادر.
+- **الوقفات** قابلة للضبط: بين المتحدثين (٠–١٥٠٠ مللي) وداخل النص (٠–٦٠٠ مللي).
+- **التطبيع** يرفع أعلى قمة إلى ‎-0.45 dB‎ تقريبًا، مع تلاشٍ قصير في بداية ونهاية كل مقطع لمنع الطقطقة.
+
+## 🎧 التصدير
+
+| الصيغة | الاستخدام |
+| :--- | :--- |
+| **WAV** | ٢٤ كيلوهرتز، أحادي، ١٦ بت، مطبَّع — جاهز للمونتاج أو الرفع. |
+| **SRT** | ترجمة زمنية لأي مشغّل فيديو أو يوتيوب. |
+| **VTT** | ترجمة ويب للصفحات والمشغلات. |
+| **TXT** | النص الكامل مع أسماء المتحدثين، بلا توقيتات. |
 
 ## 📲 تثبيت التطبيق
 
 | الجهاز | الطريقة |
 | :--- | :--- |
-| **Android / Chrome** | افتح الرابط، ثم اضغط «ثبّت التطبيق» في الأعلى أو قائمة المتصفح ← «تثبيت التطبيق». |
+| **Android / Chrome** | زر «ثبّت التطبيق» في الأعلى، أو قائمة المتصفح ← تثبيت التطبيق. |
 | **iPhone / iPad / Safari** | زر المشاركة ← «إضافة إلى الشاشة الرئيسية». |
-| **Windows / macOS / Chrome أو Edge** | أيقونة التثبيت في شريط العنوان، أو «ثبّت التطبيق» من داخل الصفحة. |
-
-بعد التثبيت يعمل التطبيق في نافذة مستقلة، ويُحدّث نفسه تلقائيًا عند توفر نسخة جديدة.
-
-## 🗣️ الأصوات على جهازك
-
-التطبيق **لا يضمّ أصواتًا مسجّلة**، بل يستخدم محرك النطق في نظامك عبر Web Speech API:
-
-- **Windows + Edge** يوفر عادةً أفضل مجموعة أصوات عربية (Microsoft Naayf وHamed وSalma وغيرها).
-- **Android** يستخدم أصوات Google TTS المثبّتة، ويمكن إضافة لغات من إعدادات النظام ← اللغة والإدخال ← تحويل النص إلى كلام.
-- **iOS / macOS** يستخدم أصوات Siri العربية المتاحة في النظام.
-
-إذا لم يظهر سوى صوت عربي واحد، فسيُستخدم للراوي وتُميَّز الشخصيات بالسرعة والنبرة. وللحصول على تعدد صوتي حقيقي، ثبّت أصواتًا عربية إضافية من إعدادات النظام ثم اضغط **إعادة البحث عن الأصوات** داخل التطبيق.
-
-> جودة النطق وطبيعته تختلف بين الأنظمة. التطبيق يختار أقرب صوت للجنس واللهجة المطلوبة، ويعرض بوضوح الصوت الذي سيستخدمه الراوي.
-
-## 🎧 تصدير ملف WAV
-
-هذه ميزة اختيارية لمن يريد ملفًا صوتيًا جاهزًا للمشاركة:
-
-- تعمل عبر محرك **Piper** المحلي، بصوت `ar_JO-kareem-medium`.
-- عند أول استخدام يُنزّل المحرك والنموذج (نحو **63 ميجابايت**) مرة واحدة، ثم يُخزَّن النموذج في المتصفح ويُعاد استخدامه دون تنزيل جديد.
-- الصوت المُصدَّر **بصوت الراوي فقط**؛ أما الاستماع متعدد الشخصيات فيتم مباشرة داخل التطبيق.
-- التصدير متاح للنصوص حتى **8000 حرف**، وقد يستغرق دقيقة أو أكثر على الهاتف.
-- يُنصح باستخدام **Chrome أو Edge على الحاسوب** لأفضل توافق. بعض المتصفحات القديمة أو أنظمة iOS قد لا تدعم محرك التصدير.
+| **Windows / macOS** | أيقونة التثبيت في شريط العنوان، أو زر «ثبّت التطبيق». |
 
 ## 🛠️ التشغيل محليًا
 
-**المتطلبات:** Node.js 20.19+ أو 22.12+ (وأي مدير حزم حديث).
+**المتطلبات:** Node.js 20.19+ أو 22.12+.
 
 ```bash
 git clone https://github.com/elkandoussi1/Multi-Voice-Storyteller-Arabic-.git
 cd Multi-Voice-Storyteller-Arabic-
 
 npm install
-npm run dev
+npm run dev       # http://localhost:5173
 ```
 
-يفتح خادم التطوير على `http://localhost:5173`.
+لتشغيل Relay محليًا (اختياري، يحتاج حساب Cloudflare):
+
+```bash
+cd relay
+npx wrangler dev   # ثم استخدم http://localhost:8787 في الإعدادات
+```
 
 ### أوامر مفيدة
 
 | الأمر | الوظيفة |
 | :--- | :--- |
-| `npm run dev` | تشغيل خادم التطوير مع التحديث الفوري. |
+| `npm run dev` | خادم التطوير مع التحديث الفوري. |
 | `npm run build` | فحص TypeScript وبناء نسخة الإنتاج في `dist/`. |
 | `npm run preview` | معاينة نسخة الإنتاج محليًا. |
-| `npm test` | تشغيل اختبارات المحلّل والأصوات وملف WAV. |
+| `npm test` | اختبارات المحلّل والصوت والأصوات وSSML وملفات الترجمة. |
 | `npm run typecheck` | فحص الأنواع فقط. |
 
 ## 🌐 النشر على GitHub Pages
 
 المستودع يتضمن سير عمل جاهزًا في `.github/workflows/deploy.yml`:
 
-1. ادفع التغييرات إلى الفرع `main`.
-2. من المستودع: **Settings ← Pages ← Build and deployment**.
-3. اختر **Source: GitHub Actions**.
-4. انتظر انتهاء سير العمل «Deploy to GitHub Pages»، ثم افتح الرابط:
+1. ادفع التغييرات إلى `main`.
+2. من المستودع: **Settings ← Pages ← Build and deployment ← Source: GitHub Actions**.
+3. انتظر سير العمل «Deploy to GitHub Pages»، ثم افتح:
    `https://elkandoussi1.github.io/Multi-Voice-Storyteller-Arabic-/`
 
-المسارات في البناء نسبية (`base: './'`)، لذا يعمل الموقع من رابط المشروع أو من نطاق مخصص دون تعديل.
-
-## 🔍 كيف يعمل؟
-
-```text
-نص القصة
-   │
-   ├─ محلّل الأدوار (scriptParser)
-   │     ├─ «الاسم:» و«الحوار» بين علامتي تنصيص
-   │     └─ تقدير الجنس والدور من الاسم
-   │
-   ├─ اختيار الأصوات (voiceCatalog)
-   │     ├─ أقرب لهجة عربية متاحة
-   │     └─ مطابقة الجنس، ثم توزيع الأصوات على الشخصيات
-   │
-   ├─ محرك السرد (useSpeech)
-   │     └─ Web Speech API: نطق، إيقاف مؤقت، انتقال بين المقاطع
-   │
-   └─ التصدير الاختياري (exportAudio)
-         └─ Piper + onnxruntime داخل المتصفح → WAV
-```
-
-- **بلا خادم:** لا تُرسل القصة إلى أي جهة؛ كل المعالجة في الصفحة.
-- **بلا مفاتيح:** لا يوجد `.env` ولا `GEMINI_API_KEY` ولا أي اتصال بخدمة ذكاء اصطناعي.
-- **PWA:** خدمة العمل (Service Worker) تخزّن التطبيق وخطوطه، فيعمل دون إنترنت بعد أول تحميل.
-- **تخزين محلي:** `localStorage` للنص والإعدادات، و`OPFS` لنموذج الصوت عند استخدام التصدير.
+المسارات نسبية (`base: './'`)، لذا يعمل الموقع من رابط المشروع أو نطاق مخصص دون تعديل.
 
 ## 🔒 الخصوصية
 
-- لا تتبّع، ولا تحليلات، ولا إعلانات.
-- لا حساب ولا بريد إلكتروني.
-- لا يُرسل النص إلى خادم؛ النطق يحدث على جهازك.
-- عند أول تحميل تُطلب ملفات التطبيق والخطوط من GitHub Pages فقط، وعند التصدير تُنزَّل ملفات Piper من HuggingFace وjsDelivr مرة واحدة.
+- لا تتبّع، ولا تحليلات، ولا إعلانات، ولا حساب.
+- **النص** يُرسل فقط إلى مصدر الصوت الذي اخترته (Edge عبر Relay الذي نشرته أنت، أو Azure/ElevenLabs مباشرة)، أو يبقى في جهازك مع المحرك المحلي.
+- **المفاتيح** تُحفظ في `localStorage` هذا المتصفح فقط، ولا تمرّ عبر أي خادم لنا.
+- **Relay** لا يخزّن النص ولا الصوت، ولا يكتب سجلات.
+- التطبيق نفسه يُحمَّل من GitHub Pages فقط، ويُخزَّن للعمل دون إنترنت.
 
 ## ⚠️ حدود معروفة
 
-- **جودة الصوت تعتمد على جهازك**، وليست أصواتًا مسجّلة بجودة استوديو.
-- **اللهجة:** إذا لم يتوفر صوت للهجة المختارة، يُستخدم أقرب صوت عربي متاح مع إشعار بذلك.
-- **التصدير** يحتاج متصفح Chromium حديثًا ومساحة تخزين كافية، ولا يشمل تعدد الشخصيات.
-- **iOS** قد يقيّد النطق في الخلفية أو يوقف الجلسة عند إغلاق الشاشة، بحسب إعدادات النظام.
-- الحد الأقصى لنص القصة **12000 حرف**، وللتصدير **8000 حرف**.
+- **أصوات Edge تحتاج Relay.** بدونه تعمل قائمة الأصوات للاستعراض فقط، أو استخدم Azure/ElevenLabs/المحرك المحلي.
+- **الحصص:** Edge عبر Relay للاستخدام الشخصي؛ Azure له حصة شهرية؛ ElevenLabs خطته المجانية محدودة. للنشر التجاري راجع شروط كل مزوّد.
+- **المحرك المحلي** يغطي صوتًا عربيًا واحدًا وجودته أقل بوضوح من الأصوات العصبية.
+- **حد النص** ٣٠٬٠٠٠ حرف للمشروع، وكل طلب صوتي حتى ٤٠٠٠ حرف (الاستوديو يقسّم تلقائيًا).
+- **iOS** قد يوقف التشغيل عند إغلاق الشاشة بحسب إعدادات النظام.
+- **الـ Relay جُرِّب على خدمة Microsoft فعليًا** (مصري، سعودي، إنجليزي، ونمط عاطفي) ويُرجِع MP3 صحيحًا. الخدمة تحدّث بصمتها من حين لآخر؛ إن توقّف العامل برسالة `403`، أعد نشر أحدث نسخة من `worker.js` فهي تحمل البصمة الحالية.
 
 ## 🗂️ بنية المشروع
 
 ```text
 Multi-Voice-Storyteller-Arabic-/
 ├── .github/workflows/deploy.yml   # نشر تلقائي على GitHub Pages
-├── public/
-│   ├── favicon.svg
-│   └── icons/                     # أيقونات PWA (192 / 512 / maskable / Apple)
-├── scripts/
-│   └── generate-icons.ps1         # توليد الأيقونات
+├── relay/
+│   ├── worker.js                  # Cloudflare Worker: /voices و /tts و /health
+│   ├── wrangler.toml
+│   └── README.md                  # دليل النشر
+├── public/                        # الأيقونات وfavicon
 ├── src/
-│   ├── components/                # المحرر، المعاينة، المشغل، الإعدادات، النوافذ
-│   ├── hooks/
-│   │   ├── useSpeech.ts           # محرك السرد والتحكم
-│   │   ├── useVoices.ts           # قراءة أصوات النظام وتحديثها
-│   │   ├── usePwaInstall.ts       # تثبيت التطبيق
-│   │   └── useToast.ts
+│   ├── components/
+│   │   ├── studio/                # المحرر، المكتبة، الطاقم، الأداء، المشغّل، الإعدادات
+│   │   ├── Header.tsx
+│   │   └── …                      # النوافذ المشتركة والتثبيت والإشعارات
+│   ├── studio/
+│   │   ├── providers/             # edge.ts · azure.ts · elevenlabs.ts · local.ts · ssml.ts
+│   │   ├── voices.ts              # كتالوج Edge والتصفية والتجميع والاختيار
+│   │   ├── synth.ts               # خط التوليد: تقسيم، أداء، إعادة محاولة
+│   │   ├── audio.ts               # المونتاج والتطبيع وWAV
+│   │   ├── srt.ts                 # SRT / VTT / TXT / JSON
+│   │   ├── credentials.ts         # المفاتيح والتحقق من الجاهزية
+│   │   ├── projects.ts            # حفظ المشروع محليًا
+│   │   ├── presets.ts             # أساليب الأداء
+│   │   ├── useStudio.ts           # المنسّق العام
+│   │   ├── useVoiceLibrary.ts     # جلب الأصوات الحيّة
+│   │   └── usePlayer.ts
 │   ├── lib/
-│   │   ├── scriptParser.ts        # تحليل الأدوار والحوار
-│   │   ├── voiceCatalog.ts        # مطابقة الأصوات بالأدوار واللهجات
-│   │   ├── exportAudio.ts         # تصدير WAV عبر Piper
-│   │   ├── playback.ts            # تقسيم النص وتوقيته
-│   │   ├── storage.ts             # الحفظ المحلي
-│   │   └── wav.ts                 # ترميز WAV ومعالجة الصوت
+│   │   ├── scriptParser.ts        # تحليل المتحدثين والحوار
+│   │   ├── wav.ts                 # ترميز WAV وتطبيع العينات
+│   │   └── download.ts
 │   ├── test/                      # اختبارات Vitest
 │   ├── App.tsx
-│   ├── constants.ts               # الأدوار واللهجات والأنماط والأمثلة
-│   ├── index.css                  # التصميم المتجاوب
+│   ├── constants.ts
+│   ├── index.css
 │   └── main.tsx
 ├── index.html
 ├── package.json
@@ -196,10 +214,10 @@ Multi-Voice-Storyteller-Arabic-/
 
 ## 🤝 المساهمة
 
-المساهمات مرحّب بها: إصلاح خلل، تحسين تحليل الأدوار، إضافة لهجة، أو تحسين الواجهة.
+المساهمات مرحّب بها: إصلاح خلل، لهجة جديدة، تحسين الأداء، أو إضافة مزوّد صوتي.
 
 1. افتح Issue لوصف المشكلة أو الاقتراح.
-2. أنشئ فرعًا، ثم أضف تغييرك مع اختبار عند الحاجة.
+2. أنشئ فرعًا، وأضف تغييرك مع اختبار عند الحاجة.
 3. شغّل `npm test` و`npm run build` قبل فتح Pull Request.
 
 ## 👤 تطوير
@@ -207,7 +225,7 @@ Multi-Voice-Storyteller-Arabic-/
 **أحمد القندوسي · Ahmed El Kandoussi**
 
 - GitHub: [@elkandoussi1](https://github.com/elkandoussi1)
-- المشروع الأصلي: [Multi-Voice-Storyteller-Arabic-](https://github.com/elkandoussi1/Multi-Voice-Storyteller-Arabic-)
+- المشروع: [Multi-Voice-Storyteller-Arabic-](https://github.com/elkandoussi1/Multi-Voice-Storyteller-Arabic-)
 
 صُنع لخدمة المحتوى العربي 🇲🇦
 
@@ -219,14 +237,25 @@ Multi-Voice-Storyteller-Arabic-/
 
 ## English quick start
 
-An Arabic-first, multi-voice storytelling PWA that runs entirely in the browser — **no Gemini, no API keys, no server**.
+An Arabic-first voiceover studio that runs in the browser and produces natural neural narration in 70+ languages and 16 Arabic dialects.
 
-### Features
+### What you get
 
-- Parses `Name:` labels and `«quoted»` dialogue, then casts each character to a different system voice based on gender and dialect.
-- Narrates instantly with the Web Speech API; stories, settings and cast are stored locally.
-- Installs as a PWA on Android, iOS, Windows and macOS, and works offline after the first visit.
-- Optional WAV export using a locally-run Piper voice (~63 MB one-time download, cached in the browser).
+- **Four voice sources:** Edge Neural through a free Cloudflare Worker relay (default), Azure Speech with your key, ElevenLabs with your key, and a local Piper fallback.
+- **Multi-speaker casting:** parses `Name:` labels and `«quoted»` dialogue, assigns a voice per speaker, and lets you override any of them.
+- **Delivery control:** eight performance presets, plus rate and pitch per speaker and pause lengths between segments.
+- **Exports:** a single normalised 24 kHz WAV, plus SRT, VTT and TXT cue sheets built from the same timings.
+- **Installable PWA** with Arabic RTL UI. Keys and text stay in your browser; no account and no analytics.
+
+### Connect the free neural voices
+
+Edge's neural endpoint rejects browser origins it does not recognise, and browsers cannot set that header. Deploy the small worker in [`relay/`](./relay/) once:
+
+1. Create a free Cloudflare account.
+2. **Workers & Pages → Create → Worker**, paste `relay/worker.js`, deploy.
+3. Open the studio → **Settings → Free neural voices**, paste the worker URL, verify.
+
+Prefer not to deploy anything? Use Azure Speech or ElevenLabs with your own key, or the offline local engine.
 
 ### Run locally
 
@@ -235,16 +264,12 @@ Requires Node.js 20.19+ or 22.12+.
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm test         # parser, voice catalog and WAV tests
+npm test         # parser, SSML, cue sheets, voice catalogue and WAV tests
 npm run build    # production build in dist/
 ```
 
 ### Deploy
 
-Push to `main`, then set **Settings → Pages → Source** to **GitHub Actions**. The included workflow builds the tests and the PWA, and publishes it to GitHub Pages.
-
-### Privacy
-
-No analytics, no accounts, no text sent to a server. Narration happens on-device. The optional export engine is downloaded once from HuggingFace/jsDelivr and then runs locally.
+Push to `main`, then set **Settings → Pages → Source** to **GitHub Actions**. The included workflow builds and publishes the PWA to GitHub Pages.
 
 </div>

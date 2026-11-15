@@ -1,0 +1,6 @@
+name = "voiceover-relay"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+# The Worker needs no bindings, no KV and no secrets. Deploy it as-is and
+# paste the resulting URL into the studio's settings screen.

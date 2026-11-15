@@ -3,16 +3,26 @@ import { Icon } from './Icon';
 
 interface HeaderProps {
   installed: boolean;
+  providerLabel: string;
+  providerReady: boolean;
   onInstall: () => void;
   onHelp: () => void;
+  onSetup: () => void;
 }
 
-export function Header({ installed, onInstall, onHelp }: HeaderProps) {
+export function Header({
+  installed,
+  providerLabel,
+  providerReady,
+  onInstall,
+  onHelp,
+  onSetup,
+}: HeaderProps) {
   return (
     <header className="app-header">
       <div className="brand">
         <div className="brand-mark" aria-hidden="true">
-          <Icon name="book" size={28} />
+          <Icon name="mic" size={26} />
           <span className="brand-spark">
             <Icon name="sparkles" size={14} />
           </span>
@@ -20,19 +30,30 @@ export function Header({ installed, onInstall, onHelp }: HeaderProps) {
         <div className="brand-copy">
           <div className="brand-title-row">
             <h1 className="brand-title">{APP_NAME}</h1>
-            <span className="brand-chip">نسخة ٢</span>
+            <span className="brand-chip">استوديو</span>
           </div>
           <p className="brand-tagline">{APP_TAGLINE}</p>
         </div>
       </div>
 
       <div className="header-actions">
-        <div className="header-badges" aria-label="مزايا التطبيق">
+        <button
+          type="button"
+          className={`st-source-chip${providerReady ? ' is-ok' : ''}`}
+          onClick={onSetup}
+          title="إدارة مصادر الأصوات"
+        >
+          <span className="st-dot" aria-hidden="true" />
+          {providerReady ? providerLabel : 'اربط الأصوات العصبية'}
+          <Icon name="settings" size={14} />
+        </button>
+
+        <div className="header-badges" aria-label="مزايا الاستوديو">
           <span className="mini-badge">
-            <Icon name="lock" size={13} /> بلا مفاتيح API
+            <Icon name="globe" size={13} /> ٣٠٠+ صوت
           </span>
           <span className="mini-badge">
-            <Icon name="headphones" size={13} /> يعمل دون إنترنت
+            <Icon name="waveform" size={13} /> WAV + SRT
           </span>
         </div>
 

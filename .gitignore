@@ -25,7 +25,7 @@ Thumbs.db
 # Test output
 coverage/
 
-# Environment files (the app needs no keys; keep the folder clean)
+# Environment files (no keys belong in the repo; user keys stay in the browser)
 .env
 .env.*
 !.env.example
