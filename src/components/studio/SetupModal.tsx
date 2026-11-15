@@ -36,6 +36,7 @@ export function SetupModal({
   const [error, setError] = useState<string | null>(null);
   const [showSteps, setShowSteps] = useState(false);
   const [copyState, setCopyState] = useState<CopyState>('idle');
+  const [copyError, setCopyError] = useState<'fetch' | 'clipboard' | null>(null);
 
   useEffect(() => {
     if (!open) return;
@@ -44,22 +45,32 @@ export function SetupModal({
     setError(null);
     setBusy(false);
     setCopyState('idle');
+    setCopyError(null);
   }, [open, initialProvider, credentials]);
 
   async function copyWorker() {
     setCopyState('busy');
+    let code: string;
     try {
       const response = await fetch(WORKER_RAW, { cache: 'no-store' });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const code = await response.text();
+      code = await response.text();
       if (!code.includes('voiceover-relay') && !code.includes('/tts')) {
         throw new Error('unexpected payload');
       }
+    } catch {
+      setCopyError('fetch');
+      setCopyState('error');
+      return;
+    }
+    try {
       await navigator.clipboard.writeText(code);
       setCopyState('done');
       setShowSteps(true);
     } catch {
+      setCopyError('clipboard');
       setCopyState('error');
+      setShowSteps(true);
     }
   }
 
@@ -163,7 +174,9 @@ export function SetupModal({
 
           {copyState === 'error' ? (
             <p className="st-hint">
-              تعذّر جلب الكود تلقائيًا. افتح{' '}
+              {copyError === 'clipboard'
+                ? 'تعذّر النسخ التلقائي (المتصفح منع الوصول إلى الحافظة). افتح '
+                : 'تعذّر جلب الكود تلقائيًا. افتح '}
               <a href={WORKER_RAW} target="_blank" rel="noreferrer">
                 الملف الخام
               </a>{' '}
